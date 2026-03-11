@@ -1,0 +1,45 @@
+@import url(reset.css);
+
+/* Font familli_______________ */
+
+body{
+	font-family: "Oswald", sans-serif;
+}
+
+/* Font size_______________ */
+
+:root{
+	--size-xxL:64px;
+	--size-xL:32px;
+	--size-L:20px;
+	--size-m:16px;
+	--size-s:13px;
+}
+
+p{ font-size: var(--size-m); }
+h1{ font-size: var(--size-xxL) }
+
+/* Font weight_______________ */
+
+:root{
+	--weight-light: 275;
+	--weight-regular: 382;
+	--weight-bold: 900;
+}
+
+p{ font-weight: var(--weight-regular);}
+h1{ font-weight: var(--weight-bold);}
+
+
+/* Font couleur_______________ */
+
+:root{
+	--couleur-Pricipale: rgb(0, 30, 255);
+	--couleur-back: rgb(180, 180, 180);
+}
+
+h1{color: var(--couleur-Pricipale);}
+body{background-color: var(--couleur-back);}
+
+
+section{min-height: 100vh;}

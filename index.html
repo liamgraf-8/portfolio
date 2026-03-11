@@ -3,29 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Liam Graf</title>
+    <title>PortfolioLiam</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+    </style>
 
     <style>
-
-        body{
-            font-family: system-ui;
-
-            min-height: 100vw;
+        
+        .Prenom{
             display: flex;
-            justify-content: center;
-            align-items: center;
             flex-direction: column;
-            
-            background: linear-gradient(blue,rgb(0, 157, 255));
-            color: yellow;
+            position: fixed;
+            margin-top: 3rem;
+            margin-left: 3rem;
         }
-        h1{font-size: 12vw;}
-        h2{font-size: 5vw;}
 
     </style>
+
 </head>
+
 <body>
-    <h1>Liam Graf</h1>
-    <h2>The best designer in the word</h2>   
+    <header>
+        <h1 class="Prenom">Liam</h1>
+        <nav>
+            <a href="#Graphisme">Graphisme</a>
+            <a href="#Photo">Photo</a>
+            <a href="#Illustration">Illustration</a>
+        </nav>
+    </header>
+
+    <section id="Graphisme">
+        <h2>Graphisme</h2>
+    </section>
+
+    <section id="Photo">
+        <h2>Photo</h2>
+    </section>
+
+    <section id="Illustration">
+        <h2>Illustration</h2>
+    </section>
 </body>
 </html>
