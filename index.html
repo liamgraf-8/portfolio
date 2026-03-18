@@ -5,18 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PortfolioLiam</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lightbox/dist/css/lightbox.css">
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
     </style>
+
 
     <style>
         
         .Prenom{
             display: flex;
             flex-direction: column;
+            align-items: center;
             position: fixed;
-            margin-top: 3rem;
-            margin-left: 3rem;
+            margin-top: 0 ;
+            margin-left: 50rem;
+            text-shadow: 0em 0em 0.1em rgb(180, 180, 180);
         }
 
     </style>
@@ -43,6 +47,36 @@
 
     <section id="Illustration">
         <h2>Illustration</h2>
+
+        <a href="img/Dessin_Rouge_big.jpg" data-lightbox="Graphisme">
+            <img class="vignette" src="img/Dessin_Rouge_web.jpg" alt="">
+        </a>
+                <a href="img/Dessin_Bleu_big.jpg" data-lightbox="Graphisme">
+            <img class="vignette" src="img/Dessin_Bleu_web.jpg" alt="">
+        </a>
+                <a href="img/Dessin_Jaune_big.jpg" data-lightbox="Graphisme">
+            <img class="vignette" src="img/Dessin_Jaune_web.jpg" alt="">
+        </a>
+
     </section>
+
+<script src="lightbox/dist/js/lightbox-plus-jquery.js"></script>
+
+<script>
+    lightbox.option({
+      'resizeDuration': 50,
+      'fadeDuration': 0,
+      'imageFadeDuration': 0,
+      'wrapAround': true,
+      'showImageNumberLabel': false,
+    })
+</script>
+<style>
+    :root{
+        --lb-border-radius: 1px;
+        --lb-image-border-width: 0px;
+    }
+</style>
+
 </body>
 </html>

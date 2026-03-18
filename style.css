@@ -41,5 +41,8 @@ h1{ font-weight: var(--weight-bold);}
 h1{color: var(--couleur-Pricipale);}
 body{background-color: var(--couleur-back);}
 
+/* mise en page _____________ */
 
-section{min-height: 100vh;}
+section{ min-height: 100vh;}
+
+.vignette{ max-width: 256px; }
