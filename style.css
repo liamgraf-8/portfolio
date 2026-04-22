@@ -41,8 +41,73 @@ h1{ font-weight: var(--weight-bold);}
 h1{color: var(--couleur-Pricipale);}
 body{background-color: var(--couleur-back);}
 
+/* deco _____________*/
+
+a {
+	text-decoration: none;
+
+	text-decoration: underline;
+	text-underline-offset: 0.3em;
+	text-decoration-thickness: 2px;
+	text-decoration-style: dashed;
+
+}
 /* mise en page _____________ */
 
-section{ min-height: 100vh;}
+:root { --space: 2rem; }
 
-.vignette{ max-width: 256px; }
+.row{
+	display: flex;
+	gap: var(--space);
+}
+
+.row > * { flex: 1;}
+
+body{
+gap: var(--space);
+}
+
+/* header{ min-height: 50vh;} */
+
+nav{ min-height: 4vh;}
+
+section{ min-height: 100vh;
+margin-top: calc( var(--space) * 3 );
+}
+
+section{
+	display: flex;
+gap: var(--space);
+	flex-wrap: wrap;
+}
+
+section > h2 { flex: 0 0 100%;}
+section > a { flex: 0 1 256px;}
+
+section .vignette {
+	aspect-ratio: 1/1;
+	object-fit: cover;
+	border-radius: 50%;
+}
+/* .vignette{ max-width: 256px; } */
+
+/* Ui _____________ */
+
+html, body {
+	scroll-behavior: smooth;
+}
+
+nav{
+	position: sticky;
+	top: 0;
+	background-color: rgb(180, 180, 180);
+	padding: 0.5 0;
+	z-index: 99;
+}
+
+h2{
+	position: static;
+	top: 2rem;
+	background: rgb(180, 180, 180);
+	padding: 0.5 0;
+}
