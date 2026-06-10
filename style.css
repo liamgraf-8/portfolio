@@ -35,7 +35,7 @@ h1{ font-weight: var(--weight-bold);}
 
 :root{
 	--couleur-Pricipale: rgb(0, 30, 255);
-	--couleur-back: rgb(180, 180, 180);
+	--couleur-back: rgb(255, 255, 255);
 }
 
 h1{color: var(--couleur-Pricipale);}
@@ -87,7 +87,7 @@ section > a { flex: 0 1 256px;}
 section .vignette {
 	aspect-ratio: 1/1;
 	object-fit: cover;
-	border-radius: 50%;
+	border-radius: 5%;
 }
 /* .vignette{ max-width: 256px; } */
 
@@ -100,7 +100,7 @@ html, body {
 nav{
 	position: sticky;
 	top: 0;
-	background-color: rgb(180, 180, 180);
+	background-color: rgb(255, 255, 255);
 	padding: 0.5 0;
 	z-index: 99;
 }
@@ -108,6 +108,11 @@ nav{
 h2{
 	position: static;
 	top: 2rem;
-	background: rgb(180, 180, 180);
+	background: rgb(255, 255, 255);
 	padding: 0.5 0;
+}
+
+body{
+	margin-left: 2rem;
+	margin-top: 2rem;
 }
